@@ -16,5 +16,5 @@ Currently building developer tooling powered by the **xAI Grok API**.
 
 ### Connect
 
-- X (Twitter): [@gxjcoo](https://x.com/gxjcoo)
+- X (Twitter): [@IfThereAreGods](https://x.com/IfThereAreGods)
 - Email: gxjcoo@gmail.com
